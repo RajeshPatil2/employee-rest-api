@@ -1,7 +1,7 @@
 EMPLOYEE MANAGEMENT REST API
 ============================
 
-*Project Title:**
+Project Title:
 **Employee Management REST API using Spring Boot**
 
 --------------------------------------------------
